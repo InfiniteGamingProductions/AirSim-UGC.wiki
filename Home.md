@@ -1,6 +1,10 @@
 Welcome to the AirSim-UGC wiki! This is where documentation for the AirSim-UGC project will live. See the [detailed AirSim documentation](https://microsoft.github.io/AirSim/) on all aspects of the AirSim plugin. And check out the [EpicGames UGC Quickstart Guide](https://github.com/EpicGames/UGCExample/blob/release/Documentation/QuickStart.md) for details of UGC.
 
+To install a UGC Package or Mod see [Installing A UGC Package](https://github.com/InfiniteGamingProductions/AirSim-UGC/wiki/Installing-A-UGC-Package)
+
 To setup your development environment see [Setup Your Development Environment](https://github.com/InfiniteGamingProductions/AirSim-UGC/wiki/Setup-Your-Development-Environment)
+
+To create a new drone vehicle see [Create a New Drone UGC Package](https://github.com/InfiniteGamingProductions/AirSim-UGC/wiki/Create-a-New-Drone-UGC-Package)
 
 ## Code of Conduct
 

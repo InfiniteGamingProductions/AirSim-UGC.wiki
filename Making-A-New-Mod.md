@@ -1,0 +1,1 @@
+View [EpicGames/UGCExample](https://github.com/EpicGames/UGCExample/blob/release/Documentation/QuickStart.md#making-a-new-mod). If the steps change from there it will be updated here.

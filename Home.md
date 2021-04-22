@@ -6,4 +6,4 @@ This project has adopted the [Microsoft Open Source Code of Conduct](https://ope
 
 ## License
 
-This project is released under the MIT License. Please review the [License file](LICENSE) for more details.
+This project is released under the MIT License. Please review the [License file](https://github.com/InfiniteGamingProductions/AirSim-UGC/blob/main/LICENSE) for more details.

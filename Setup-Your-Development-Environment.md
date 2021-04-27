@@ -1,6 +1,6 @@
 # Prerequisites
-* Visual Studio 2019 Community or higher. Ensure you have the Visual Studio .NET desktop development component installed.
-* ~150GB of free disk space
+* Visual Studio 2019 Community or higher. Ensure you have the Visual Studio .NET desktop development component installed. If it is your first time using Visual Studio with Unreal Engine 4 checkout the [Visual Studio Setup For Unreal Engine](https://docs.unrealengine.com/en-US/ProductionPipelines/DevelopmentSetup/VisualStudioSetup/index.html). Also check out the [UnrealVS Extension](https://docs.unrealengine.com/en-US/ProductionPipelines/DevelopmentSetup/VisualStudioSetup/UnrealVS/index.html).
+* ~150GB of free disk space for temp build files that UE4 generates
 
 # Install Unreal Engine from source code
 1. First you will need to get access to the UE4 source code. To do that follow the instructions [here](https://www.unrealengine.com/en-US/ue4-on-github). Keep in mind you will need a GitHub account and a Epic Games account.

@@ -12,7 +12,7 @@
 ![](https://github.com/InfiniteGamingProductions/AirSim-UGC/blob/main/Docs/Images/01.png)
 2. Place AirSim-UGC in the newly created directory.
 ![](https://github.com/InfiniteGamingProductions/AirSim-UGC/blob/main/Docs/Images/02.png)
-3. Get the latest [AirLib build](https://github.com/InfiniteGamingProductions/AirSim-UGC/releases/tag/AirLib-v0.1) unzip and place it in AirsimUGC/Plugins/AirSim/Source or if you would prefer to build it yourself follow the setup directions in [Microsoft/AirSim](https://github.com/microsoft/AirSim) and copy AirLib from Unreal/Plugins/AirSim/Source.
+3. Get the latest [AirLib build](https://github.com/InfiniteGamingProductions/AirSim-UGC/releases/tag/AirLib-v0.1) unzip and place it in AirsimUGC/Plugins/AirSim/Source or if you would prefer to build it yourself follow the setup directions in [Microsoft/AirSim](https://github.com/microsoft/AirSim) and copy AirLib from Unreal/Plugins/AirSim/Source. (Note: There are a few files that have changed slightly from the base AirLib when copping the AirLib Files dont replace the ones that are already there.)
 4. Run **GenerateProjectFiles.bat** in your UE4 root directory.
 5. Open **UE4.sln**.
 6. If you haven't yet, build **UE4** and **UnrealPak** projects. Keep in mind that this can take a while depending on your setup.

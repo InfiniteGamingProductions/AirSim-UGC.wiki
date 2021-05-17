@@ -53,3 +53,6 @@ Next we need to bind the rotating movement components to the prop meshes and add
 ![](https://github.com/InfiniteGamingProductions/AirSim-UGC/blob/main/Docs/Images/24.png)
  - Finally on your Event Graph Begin Play Call the functions we just made.
 ![](https://github.com/InfiniteGamingProductions/AirSim-UGC/blob/main/Docs/Images/25.png)
+
+## Exporting the drone mod
+See [Exporting A UGC Mod](https://github.com/InfiniteGamingProductions/AirSim-UGC/wiki/Exporting-a-UGC-Mod)

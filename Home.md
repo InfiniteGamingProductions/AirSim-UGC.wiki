@@ -4,7 +4,7 @@ To install a UGC Package or Mod see [Installing A UGC Package](https://github.co
 
 To setup your development environment see [Setup Your Development Environment](https://github.com/InfiniteGamingProductions/AirSim-UGC/wiki/Setup-Your-Development-Environment)
 
-To create a new drone vehicle see [Create a New Drone UGC Package](https://github.com/InfiniteGamingProductions/AirSim-UGC/wiki/Create-a-New-Drone-UGC-Package)
+To create a new drone vehicle see [Create a New Drone](https://github.com/InfiniteGamingProductions/AirSim-UGC/wiki/Creating-a-New-Drone)
 
 ## Code of Conduct
 

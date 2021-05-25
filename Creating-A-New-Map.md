@@ -17,6 +17,7 @@
 2. Set the Game Mode Override to AirSimGameMode in world settings
 ![](https://github.com/InfiniteGamingProductions/AirSim-UGC/blob/main/Docs/Images/34.png)
 3. Add any assets you want to be in the level. Be sure to save them in the UGC Package you created so they get exported later.
+4. If you are using the newer SkyAtmosphere for Lighting you need to set it up to work with Exponential Height Fog. Follow the docs [here](https://docs.unrealengine.com/en-US/BuildingWorlds/FogEffects/SkyAtmosphere/index.html#exponentialheightfog) to see how to do that.
 
 ## Export the UGC Package
 - See [Exporting A UGC Mod](https://github.com/InfiniteGamingProductions/AirSim-UGC/wiki/Exporting-a-UGC-Mod)
